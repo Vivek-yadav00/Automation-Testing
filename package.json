@@ -1,0 +1,16 @@
+{
+  "name": "pw",
+  "version": "1.0.0",
+  "description": "this is testing",
+  "license": "ISC",
+  "author": "vivek",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^26.1.2"
+  }
+}
